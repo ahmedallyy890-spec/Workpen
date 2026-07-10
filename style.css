@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(26, 33, 36);
+    color: white;
+}
+.cont {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    color: rgb(242, 242, 254);
+    flex-direction: column;
+}
+.cont a {
+    display: inline-block;
+    padding: 5px;
+    background-color: rgb(242, 242, 254);
+    color: black;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+.cont a:hover {
+    transform: scale(1.3) rotate(5deg);
+    background-color: rgb(212, 212, 219);
+}
+.cont2 {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+.frame {
+    width: 90%;
+    background-color: rgba(32, 38, 44, 0.718);
+    padding: 15px;
+    border-radius: 30px;
+    color: white;
+    border: 2px rgb(77, 88, 99) solid;
+}
+.chats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.chats .chat {
+    background-color: rgb(0, 0, 0, 0);
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 2px rgb(77, 88, 99) solid;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    cursor: pointer;
+}
+.chats .chat span {
+    color: rgba(255, 255, 255, 0.546);
+}
+.project {
+    background-color: rgb(0, 0, 0, 0);
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 2px rgb(77, 88, 99) solid;
+    border-radius: 10px;
+    width: 250px;
+    cursor: pointer;
+}
+.framework {
+    text-align: center;
+    background: linear-gradient(100deg, rgb(16, 21, 25), rgb(41, 58, 80), rgb(78, 54, 86));
+    height: 100px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    border: 2px black solid;
+    cursor: pointer;
+}
+.homebtn {
+    text-decoration: none;
+    font-size: x-large;
+    display: inline-block;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    border-radius: 50%;
+    padding: 10px;
+    border: 2px rgb(77, 88, 99) solid;
+    background-color: rgb(26, 33, 36);
+}
+.partners {
+    display: flex;
+    justify-content: center;
+    height: 80vh;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.partners .partner {
+    border: 2px rgb(77, 88, 99) solid;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.partners .partner:hover {
+    background-color: rgba(0, 0, 0, 0.148);
+}
+.cont3 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 130px;
+    background-color: rgba(0, 191, 255, 0.093);
+    width: 470px;
+    border: 2px solid slateblue;
+    border-radius: 30px;
+    align-items: center;
+}
